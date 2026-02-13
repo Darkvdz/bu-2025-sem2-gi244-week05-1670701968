@@ -10,7 +10,7 @@ public class SpawnManager : MonoBehaviour
 
     void Start()
     {
-        InvokeRepeating(nameof(Spawn), 1, 1f);
+        InvokeRepeating(nameof(Spawn),1f,2f);
     }
 
     void Spawn()
